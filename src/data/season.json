@@ -1,0 +1,12 @@
+{
+  "name": "Noblesville Soccer League",
+  "season": "Summer 2025",
+  "status": "active",
+  "entryFee": 100,
+  "rosterMin": 8,
+  "rosterMax": 14,
+  "prizePool": 320,
+  "location": "Moose Lodge #540 — 950 Field Dr, Noblesville IN 46060",
+  "gameNight": "Saturdays",
+  "kickoff": "6:30 PM"
+}

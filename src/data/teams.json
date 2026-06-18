@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "FC Noblesville",  "initials": "FCN", "color": "#1a3a5c", "w": 5, "l": 1, "gf": 18, "ga": 7  },
+  { "id": 2, "name": "Hamilton United", "initials": "HU",  "color": "#166534", "w": 4, "l": 2, "gf": 14, "ga": 9  },
+  { "id": 3, "name": "North Side SC",   "initials": "NSC", "color": "#b45309", "w": 4, "l": 2, "gf": 12, "ga": 10 },
+  { "id": 4, "name": "Moose FC",        "initials": "MFC", "color": "#7c3aed", "w": 3, "l": 3, "gf": 11, "ga": 11 },
+  { "id": 5, "name": "River City",      "initials": "RC",  "color": "#0d7377", "w": 3, "l": 3, "gf": 10, "ga": 13 },
+  { "id": 6, "name": "Saturday Kings",  "initials": "SK",  "color": "#991b1b", "w": 2, "l": 4, "gf": 9,  "ga": 14 },
+  { "id": 7, "name": "The Regulars",    "initials": "TR",  "color": "#1e40af", "w": 1, "l": 5, "gf": 7,  "ga": 16 },
+  { "id": 8, "name": "Pitch Perfect",   "initials": "PP",  "color": "#854d0e", "w": 1, "l": 5, "gf": 6,  "ga": 17 }
+]
